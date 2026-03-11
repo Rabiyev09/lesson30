@@ -48,5 +48,5 @@ console.log("Условие для x:", condition1);
 // y возвращает false если больше 10 или меньше 5
 let y = 8;
 
-let condition2 = !(y > 10 || y < 5);
+let condition2 = (y > 10 || y < 5);
 console.log("Условие для y:", condition2);
