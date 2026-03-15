@@ -38,10 +38,7 @@ console.log(10 == "10"); // true
 console.log(10 === "10"); // false
 
 
-
-let x = 12;
-
-let condition1 = (x % 2 === 0 || x % 3 === 0) && x % 6 !== 0;
+let condition1 = !(x % 2 === 0 || x % 3 === 0) && x % 6 !== 0;
 console.log("Условие для x:", condition1);
 
 
